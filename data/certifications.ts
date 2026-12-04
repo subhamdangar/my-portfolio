@@ -31,6 +31,16 @@ export const certifications: Certification[] = [
     description:
       "12-week NPTEL course covering modern C++ programming concepts including object-oriented programming, STL, templates, memory management, lambda expressions, exception handling, and efficient software development practices.",
 },
+
+  {
+    id: "introduction-to-llm",
+    title: "Introduction to Large Language Models (LLMs)",
+    issuer: "NPTEL (IIT Madras)",
+    date: "April 2026",
+    credentialUrl: "https://drive.google.com/file/d/1y4-kUGDVytyLvfT96QeMIhAsTI-IDGck/view?usp=drive_link",
+    description:
+        "Successfully completed the 12-week NPTEL certification course with a score of 85%, securing a position among the top 2% of candidates. Covered natural language processing, deep learning-based language modeling, Transformer architectures, attention mechanisms, LLM training, and model alignment.",
+},
   // {
   //   id: "distributed-spark",
   //   title: "Distributed Computing with Spark",
@@ -52,3 +62,6 @@ export const certifications: Certification[] = [
 
   // ===== ADD YOUR NEW CERTIFICATIONS BELOW =====
 ];
+
+
+
